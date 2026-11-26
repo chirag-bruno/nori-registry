@@ -82,6 +82,32 @@ versions:
         type: zip
         url: https://nodejs.org/dist/v27.0.0-alpha.0.1.1/node-v27.0.0-alpha.0.1.1-win-x64.zip
         checksum: sha256:67a346171e62714202df7dc571f72e894034616bcb15fc5d664f998adb7fa07a
+  - version: 27.0.0-alpha.0.2.0
+    bins:
+      - bin/node
+      - bin/npm
+      - bin/npx
+    platforms:
+      linux-arm64:
+        type: tar.gz
+        url: https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-linux-arm64.tar.gz
+        checksum: sha256:844ae340fdcd1acc8942368d2e2adf745ac86b0c21a308cc00ff7c93b130a215
+      linux-amd64:
+        type: tar.gz
+        url: https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-linux-x64.tar.gz
+        checksum: sha256:98fbc9921291f969514c2a37a0b9b5bd84dcb84eb9a6f3303292a1ca3fbcc1ed
+      macos-arm64:
+        type: tar.gz
+        url: https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-darwin-arm64.tar.gz
+        checksum: sha256:6cdb0bb6197e61d456b6161e259c5fe534c3ef516fbbb9a24eb86a59ba132e20
+      windows-arm64:
+        type: zip
+        url: https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-win-arm64.zip
+        checksum: sha256:da995c5787e6d85c8f7090d4641c8fe142bba5a5c5ec0757901998043d4e4d3b
+      windows-amd64:
+        type: zip
+        url: https://nodejs.org/dist/v27.0.0-alpha.0.2.0/node-v27.0.0-alpha.0.2.0-win-x64.zip
+        checksum: sha256:7e081d551d5cb74da7e8dc3fd3cc2b7b42cfb1eedac6ae53e5fd30a82ce3be2d
   - version: 26.13.1
     bins:
       - bin/node
