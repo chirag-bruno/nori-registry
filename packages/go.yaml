@@ -4,6 +4,42 @@ description: The Go programming language
 homepage: https://go.dev
 license: BSD-3-Clause
 versions:
+  - version: 1.27.5
+    bins:
+      - bin/go
+    platforms:
+      macos-amd64:
+        type: tar.gz
+        url: https://go.dev/dl/go1.27.5.darwin-amd64.tar.gz
+        checksum: sha256:830cfc7aa9cac957f03908131bee2a0e0e5d5b22f1596e2b5dcdd8740e1ee597
+      macos-arm64:
+        type: tar.gz
+        url: https://go.dev/dl/go1.27.5.darwin-arm64.tar.gz
+        checksum: sha256:fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0
+      linux-x86:
+        type: tar.gz
+        url: https://go.dev/dl/go1.27.5.linux-386.tar.gz
+        checksum: sha256:55e419f43a03c4e560658ffc0ba28b4c7c1e0b7b609305bfc3afebf0f996e1c1
+      linux-amd64:
+        type: tar.gz
+        url: https://go.dev/dl/go1.27.5.linux-amd64.tar.gz
+        checksum: sha256:174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91
+      linux-arm64:
+        type: tar.gz
+        url: https://go.dev/dl/go1.27.5.linux-arm64.tar.gz
+        checksum: sha256:6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb
+      windows-x86:
+        type: zip
+        url: https://go.dev/dl/go1.27.5.windows-386.zip
+        checksum: sha256:7c9012d8203902d3298d1a9ec9a619a25c49fd98721fdd2fe5e657cfd72684aa
+      windows-amd64:
+        type: zip
+        url: https://go.dev/dl/go1.27.5.windows-amd64.zip
+        checksum: sha256:d32fac0b088b92c35df5c230fd5e8a71f3b68c5196c5c53dd349cbcb989e1847
+      windows-arm64:
+        type: zip
+        url: https://go.dev/dl/go1.27.5.windows-arm64.zip
+        checksum: sha256:b7e41817ec8dac63a69df507c489b0ea4d958e7fd14fd16e2cf3656b14abf2ef
   - version: 1.27.4
     bins:
       - bin/go
@@ -184,6 +220,42 @@ versions:
         type: zip
         url: https://go.dev/dl/go1.27.0.windows-arm64.zip
         checksum: sha256:6e0156b9788209931dd340fadc04171ce15063c17b51c92e7b86b51109626e90
+  - version: 1.26.12
+    bins:
+      - bin/go
+    platforms:
+      macos-amd64:
+        type: tar.gz
+        url: https://go.dev/dl/go1.26.12.darwin-amd64.tar.gz
+        checksum: sha256:2fe7122cfcb50fd1e41e804402900c9ff142bd00aa9e4ffaa0de4f0340b0b5e6
+      macos-arm64:
+        type: tar.gz
+        url: https://go.dev/dl/go1.26.12.darwin-arm64.tar.gz
+        checksum: sha256:8b4ad658d0e26c675a8ea1577dd19720e0abaa71d1b74745fb780e271889674d
+      linux-x86:
+        type: tar.gz
+        url: https://go.dev/dl/go1.26.12.linux-386.tar.gz
+        checksum: sha256:27c90290e0dd678741bf3d517e2b7b846b1e4e1239dd6e58ac26064f7e93239a
+      linux-amd64:
+        type: tar.gz
+        url: https://go.dev/dl/go1.26.12.linux-amd64.tar.gz
+        checksum: sha256:625e6b3f7170876645a980a9c5813c1bba8b3182ba2d06f002b8dcbb599b9f1f
+      linux-arm64:
+        type: tar.gz
+        url: https://go.dev/dl/go1.26.12.linux-arm64.tar.gz
+        checksum: sha256:f9d17b1a3568a74cf5ff519f43de64dd6b90460fb0fc875324b3df8aba991428
+      windows-x86:
+        type: zip
+        url: https://go.dev/dl/go1.26.12.windows-386.zip
+        checksum: sha256:e767725f5121ce79b2a44b4940c75afda141d3a51d620ee7ac4f8ad44a252cce
+      windows-amd64:
+        type: zip
+        url: https://go.dev/dl/go1.26.12.windows-amd64.zip
+        checksum: sha256:9c7ccefaccc9865cc5493fb02f6eddc053d45acbc6e86f30ab6c400613d7fcf4
+      windows-arm64:
+        type: zip
+        url: https://go.dev/dl/go1.26.12.windows-arm64.zip
+        checksum: sha256:c197d382c02a4f74f1d693fd055d8901d485457f8509c3ddd07a445635d86ef3
   - version: 1.26.11
     bins:
       - bin/go
