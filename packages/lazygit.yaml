@@ -4,6 +4,42 @@ description: simple terminal UI for git commands
 homepage: https://github.com/jesseduffield/lazygit
 license: MIT
 versions:
+  - version: 0.68.0
+    bins:
+      - lazygit
+    platforms:
+      macos-arm64:
+        type: tar.gz
+        url: https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_arm64.tar.gz
+        checksum: sha256:fe9fec74347dd42eb82d89c85ad0cfc8182b127d64ab1abc10168ae5c810862e
+      macos-amd64:
+        type: tar.gz
+        url: https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_x86_64.tar.gz
+        checksum: sha256:c1959acf74a07087eb5892a7064981a16b8438973723950a2936d6e76a3b1901
+      linux-x86:
+        type: tar.gz
+        url: https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_32-bit.tar.gz
+        checksum: sha256:f76dfd1f4c20064e6ef8dea041985ddebfc07f0f455b0e7ee549d4da82dc1891
+      linux-arm64:
+        type: tar.gz
+        url: https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_arm64.tar.gz
+        checksum: sha256:13b33efd07da18bb72728c794aafbcd5a5f6dd21ad427a235e4edf161660ccce
+      linux-amd64:
+        type: tar.gz
+        url: https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_armv6.tar.gz
+        checksum: sha256:5b88f1c61acbb17e633f24d03fb3d215f6150601bcaa5be386e54f46c683743e
+      windows-x86:
+        type: zip
+        url: https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_32-bit.zip
+        checksum: sha256:ff126553223e294d68a9ff05ef5baab16dc13054314b66ba5580acef49405fbb
+      windows-arm64:
+        type: zip
+        url: https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_arm64.zip
+        checksum: sha256:842765e15b6fd4ac6460a689db2569bb3d051bdd59ce31742c8ff54e816804b0
+      windows-amd64:
+        type: zip
+        url: https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_x86_64.zip
+        checksum: sha256:b8268b59245b7c78267137000194ff23c9072c9d7797689b82f8c7f67e1687b8
   - version: 0.67.0
     bins:
       - lazygit
